@@ -28,21 +28,21 @@ jobs:
           persist-credentials: false
 
       - name: Set up mise toolchain
-        uses: jdx/mise-action@c2a87611a18de5b3828c5652fe268e992400cb5c # v4.3.0
+        uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
         with:
-          version: "2026.8.14"
+          version: "2026.12.14"
           cache: true
           github_token: ${{ github.token }}
 
       - name: Verify toolchain
         run: |
-          test "$(node --version)" = "v24.19.0"
+          test "$(node --version)" = "v26.15.1"
           YARN_BIN="$(mise which yarn)" node <<'NODE'
           const { createHash } = require("node:crypto");
           const { readFileSync } = require("node:fs");
           const { packageManager } = require("./package.json");
 
-          const expected = /^yarn@4\.18\.0\+sha512\.([a-f0-9]{128})$/.exec(
+          const expected = /^yarn@4\.19\.0\+sha512\.([a-f0-9]{128})$/.exec(
             packageManager,
           );
           if (!expected) {
@@ -56,7 +56,7 @@ jobs:
             throw new Error("Yarn artifact checksum does not match packageManager");
           }
           NODE
-          test "$(yarn --version)" = "4.18.0"
+          test "$(yarn --version)" = "4.19.0"
 
       - name: Install dependencies
         run: yarn install --immutable

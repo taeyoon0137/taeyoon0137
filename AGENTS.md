@@ -86,7 +86,7 @@ README에는 확인된 사실만 씁니다. 추측, 임시 운영 정보, secret
 
 ## 🛠️ 명령
 
-이 저장소는 mise로 Node `24.19.0`과 Yarn Berry `4.18.0`을 고정합니다. 실행 버전의 source-of-truth는 `mise.toml`이며, `mise.lock`으로 지원 플랫폼의 도구 아티팩트 URL과 제공되는 체크섬을 고정합니다. `packageManager`는 Changesets 등 Yarn 생태계 도구의 호환 메타데이터와 Yarn 아티팩트의 SHA-512를 유지하며, 그 버전은 `mise.toml`의 Yarn 버전과 같아야 합니다.
+이 저장소는 mise로 Node `26.15.1`과 Yarn Berry `4.19.0`을 고정합니다. 실행 버전의 source-of-truth는 `mise.toml`이며, `mise.lock`으로 지원 플랫폼의 도구 아티팩트 URL과 제공되는 체크섬을 고정합니다. `packageManager`는 Changesets 등 Yarn 생태계 도구의 호환 메타데이터와 Yarn 아티팩트의 SHA-512를 유지하며, 그 버전은 `mise.toml`의 Yarn 버전과 같아야 합니다.
 
 - mise 설치 확인: `mise --version`
 - 고정 도구 확인: `mise current`, `node --version`, `yarn --version`
@@ -96,7 +96,7 @@ README에는 확인된 사실만 씁니다. 추측, 임시 운영 정보, secret
 - 린트: `yarn run lint`
 - 전체 취약점 확인: `yarn npm audit --all --recursive`
 
-GitHub Actions는 SHA로 고정한 `jdx/mise-action`과 mise `2026.8.14`를 사용하며, `mise.lock` 기반 잠금 설치를 수행합니다. action이나 mise 버전을 올릴 때는 공식 릴리스와 전체 커밋 SHA를 확인하고 lockfile을 다시 생성합니다.
+GitHub Actions는 SHA로 고정한 `jdx/mise-action`과 mise `2026.12.14`를 사용하며, `mise.lock` 기반 잠금 설치를 수행합니다. action이나 mise 버전을 올릴 때는 공식 릴리스와 전체 커밋 SHA를 확인하고 lockfile을 다시 생성합니다.
 
 Yarn은 `mise.toml`에서 `aqua:yarnpkg/berry` 백엔드로 명시합니다. mise 레지스트리의 기본 `yarn` 별칭이 사용하는 vfox 백엔드는 현재 `mise.lock`에 다운로드 URL을 기록하지 않아 잠금 설치가 실패하므로, 해당 백엔드가 lockfile URL을 지원하는지 확인하기 전에는 기본 별칭으로 바꾸지 않습니다.
 
