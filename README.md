@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://brandazine.com/">
-    <img src="https://img.shields.io/badge/2026.%208.%20~-%23FFFFFF?logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5IDApIj4KICAgIDxwYXRoIGQ9Ik0wIDBIMi40MzA2NFYzMkgwVjBaIiBmaWxsPSJ3aGl0ZSIgLz4KICAgIDxwYXRoIGQ9Ik04Ljc5NjggMjEuODYyMkMxMS41MzU0IDIxLjg3NDkgMTMuNzA2NyAyNC4wODMzIDEzLjY5NDQgMjYuODQzNEMxMy42ODI2IDI5LjUzMDEgMTEuNDU0MyAzMS43MTQgOC43Mzk3OCAzMS43MDA1QzYuMDY0NTYgMzEuNjg3IDMuODcwMDYgMjkuNDU2NiAzLjg4MTg4IDI2Ljc2NEMzLjg5NDEzIDI0LjA1NjcgNi4xMDY4IDIxLjg0OTUgOC43OTY4IDIxLjg2MjJaTTguNzk0MjcgMjkuMzcyOUMxMC4yMTkxIDI5LjM3IDExLjM3ODcgMjguMjA3OSAxMS4zNzk1IDI2Ljc4MjZDMTEuMzgwNCAyNS4zNTIzIDEwLjIwMzkgMjQuMTc5NiA4Ljc3NDQyIDI0LjE4NTVDNy4zNTU0OSAyNC4xOTE1IDYuMjAzMTEgMjUuMzYxNiA2LjIwNzM0IDI2Ljc5MTVDNi4yMTExNCAyOC4yMjM1IDcuMzY2NDcgMjkuMzc1OSA4Ljc5NDY5IDI5LjM3MjlIOC43OTQyN1oiIGZpbGw9IndoaXRlIiAvPgogIDwvZz4KPC9zdmc%2BCg%3D%3D&logoColor=%23FFFFFF&label=In%C3%A9dit%20Corp.&labelColor=%23000000" />
+    <img src="https://img.shields.io/badge/2026.%208.%20~-%23FFFFFF?logo=data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5IDApIj4KICAgIDxwYXRoIGQ9Ik0wIDBIMi40MzA2NFYzMkgwVjBaIiBmaWxsPSJ3aGl0ZSIgLz4KICAgIDxwYXRoIGQ9Ik04Ljc5NjggMjEuODYyMkMxMS41MzU0IDIxLjg3NDkgMTMuNzA2NyAyNC4wODMzIDEzLjY5NDQgMjYuODQzNEMxMy42ODI2IDI5LjUzMDEgMTEuNDU0MyAzMS43MTQgOC43Mzk3OCAzMS43MDA1QzYuMDY0NTYgMzEuNjg3IDMuODcwMDYgMjkuNDU2NiAzLjg4MTg4IDI2Ljc2NEMzLjg5NDEzIDI0LjA1NjcgNi4xMDY4IDIxLjg0OTUgOC43OTY4IDIxLjg2MjJaTTguNzk0MjcgMjkuMzcyOUMxMC4yMTkxIDI5LjM3IDExLjM3ODcgMjguMjA3OSAxMS4zNzk1IDI2Ljc4MjZDMTEuMzgwNCAyNS4zNTIzIDEwLjIwMzkgMjQuMTc5NiA4Ljc3NDQyIDI0LjE4NTVDNy4zNTU0OSAyNC4xOTE1IDYuMjAzMTEgMjUuMzYxNiA2LjIwNzM0IDI2Ljc5MTVDNi4yMTExNCAyOC4yMjM1IDcuMzY2NDcgMjkuMzc1OSA4Ljc5NDY5IDI5LjM3MjlIOC43OTQyN1oiIGZpbGw9IndoaXRlIiAvPgogIDwvZz4KPC9zdmc%2BCg%3D%3D&logoColor=%23FFFFFF&label=In%C3%A9dit%20Inc.&labelColor=%23000000" />
   </a>
   <br />
   <a href="https://vendit.co.kr">
@@ -22,10 +22,19 @@
 
 ## 👋 About Me
 
-- Product Designer [@Inédit Corp.]
+- Product Designer [@Inédit Inc.] (Brandazine)
 - Product Designer [@Vendit Inc.]
 - Lead Product Designer & FE Engineer(RN) [@Whatssub Co., Ltd.]
 - [Resume – Taeyoon Dot.]
+
+## 📦 Personal Projects
+
+- [Arch] – 평소 쓰는 AI 에이전트를 연결해 탭에서 바로 작업을 맡길 수 있는 macOS용 브라우저
+- [Project Stellar] – (개발 중) 디자인 파일을 폴더와 Git 저장소에서 관리하는 macOS용 UI 디자인 도구
+- [Flow] – 제품 기획 단계에서 애플리케이션의 사용자 경험을 재사용과 확장이 쉬운 단위로 추상화하는 설계 방법론
+- [Echoscript] – 각 스크립트의 실행 시작과 종료를 기록하는 Yarn 플러그인
+- [eslint-config-taeyoon] – 개인 프로젝트에서 쓰는 ESLint 설정을 담은 npm 패키지
+- [readme-md], [agents-md], [utility-scripts] – README.md와 AGENTS.md 작성 지침 및 기본 서식, macOS용 스크립트 모음
 
 ## 🔥 Tech Stack
 
@@ -66,8 +75,16 @@
 
 - 이 [README.md] 상단의 배너는 라이트모드와 다크모드에 따라 색상이 변한답니다!
 
-[@Inédit Corp.]: https://brandazine.com/
+[@Inédit Inc.]: https://brandazine.com/
 [@Vendit Inc.]: https://www.vendit.co.kr/
 [@Whatssub Co., Ltd.]: https://whatssub.co
 [Resume – Taeyoon Dot.]: https://resume.taeyoon.xyz/
+[Arch]: https://github.com/taeyoon0137/arch-browser
+[Project Stellar]: https://github.com/taeyoon0137/project-stellar
+[Flow]: https://github.com/taeyoon0137/flow
+[Echoscript]: https://github.com/taeyoon0137/echoscript
+[eslint-config-taeyoon]: https://github.com/taeyoon0137/eslint-config-taeyoon
+[readme-md]: https://github.com/taeyoon0137/readme-md
+[agents-md]: https://github.com/taeyoon0137/agents-md
+[utility-scripts]: https://github.com/taeyoon0137/utility-scripts
 [README.md]: #
