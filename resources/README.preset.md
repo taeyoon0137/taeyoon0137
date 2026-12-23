@@ -16,7 +16,7 @@
     <img src="https://img.shields.io/badge/2024.%2011.%20~%202026.%207.-%23FFFFFF?logo=data:image/svg+xml;base64,{{KEY_VENDIT}}&logoColor=%23FFFFFF&label=Vendit%20Inc.&labelColor=%2384858E" />
   </a>
   <a href="https://whatssub.co">
-    <img src="https://img.shields.io/badge/2020.%203.%20~%202024.%209.-%23FFFFFF?logo=data:image/svg+xml;base64,{{KEY_WHATSSUB}}&logoColor=%23FFFFFF&label=Whatssub%20Co.%2CLtd.&labelColor=%2384858E" />
+    <img src="https://img.shields.io/badge/2020.%203.%20~%202024.%2010.-%23FFFFFF?logo=data:image/svg+xml;base64,{{KEY_WHATSSUB}}&logoColor=%23FFFFFF&label=Whatssub%20Co.%2CLtd.&labelColor=%2384858E" />
   </a>
 </p>
 
