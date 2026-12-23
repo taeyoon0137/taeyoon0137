@@ -14,7 +14,7 @@
     "lint": "remark --frail --quiet .",
     "format": "remark --output --quiet .",
     "readme": "bash ./scripts/readme_update.sh",
-    "release:version": "changeset version && yarn install && yarn readme"
+    "release:version": "changeset version && yarn readme"
   },
   "devDependencies": {
     "@changesets/cli": "^3.2.0",
