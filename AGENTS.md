@@ -124,8 +124,8 @@ Yarn은 `mise.toml`에서 `aqua:yarnpkg/berry` 백엔드로 명시합니다. mis
 
 변경 후 가능한 범위에서 아래를 실행합니다.
 
-- 에이전트 지침 변경: `test -f AGENTS.md`, `test -L CLAUDE.md`, `test "$(readlink CLAUDE.md)" = "AGENTS.md"`, `git diff --check`
-- `resources/README.preset.md` 변경: `yarn run readme` 후 `git diff --check`
+- 에이전트 지침 변경: `test -f AGENTS.md`, `test -L CLAUDE.md`, `test "$(readlink CLAUDE.md)" = "AGENTS.md"`, `yarn run lint`, `git diff --check`
+- `resources/README.preset.md` 변경: `yarn run readme` 후 `yarn run lint`, `git diff --check`
 - 히어로 wrapper 또는 `resources/hero.*` 이미지 변경: `yarn run readme` 후 `git diff --check`
 - 로고 SVG 변경: `yarn run readme` 후 `git diff --check`
 - 스크립트 변경: 영향을 받는 생성 명령 실행 후 `git diff --check`
