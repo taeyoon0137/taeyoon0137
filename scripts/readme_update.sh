@@ -200,12 +200,4 @@ perl -0pe '
   s|\.\./CLAUDE\.md|./CLAUDE.md|g;
 ' "$PROJECT_NAME" "$DISPLAY_NAME" "$REPOSITORY_URL" "$BADGE_BLOCK" "$INEDIT_SYMBOL" "$VENDIT_SYMBOL" "$WHATSSUB_SYMBOL" "$PRESET_README_FILE" > "$README_FILE"
 
-if command -v prettier >/dev/null 2>&1; then
-  prettier --write --log-level warn "$README_FILE" >/dev/null
-elif [ -x "$ROOT_DIR/node_modules/.bin/prettier" ]; then
-  "$ROOT_DIR/node_modules/.bin/prettier" --write --log-level warn "$README_FILE" >/dev/null
-elif command -v yarn >/dev/null 2>&1 && [ -f "$ROOT_DIR/package.json" ]; then
-  (cd "$ROOT_DIR" && yarn prettier --write --log-level warn "$README_FILE" >/dev/null 2>&1) || true
-fi
-
 echo "README.md and readme-hero.svg updated successfully"

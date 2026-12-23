@@ -11,16 +11,14 @@
   },
   "bugs": "https://github.com/Taeyoon0137/Taeyoon0137/issues",
   "scripts": {
-    "lint": "eslint .",
+    "lint": "remark --frail --quiet .",
+    "format": "remark --output --quiet .",
     "readme": "bash ./scripts/readme_update.sh",
     "release:version": "changeset version && yarn install && yarn readme"
   },
-  "prettier": "eslint-config-taeyoon/prettier",
   "devDependencies": {
     "@changesets/cli": "^3.2.0",
-    "eslint": "^9.39.5",
-    "eslint-config-taeyoon": "0.2.2",
-    "prettier": "^3.10.3",
-    "typescript": "^6.0.3"
+    "@taeyoon0137/configs": "^0.1.2",
+    "remark-cli": "^12.0.1"
   }
 }

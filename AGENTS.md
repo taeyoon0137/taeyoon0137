@@ -94,6 +94,7 @@ README에는 확인된 사실만 씁니다. 추측, 임시 운영 정보, secret
 - Changeset 작성: `yarn changeset`
 - README와 히어로 SVG 재생성: `yarn run readme` 또는 `./scripts/readme_update.sh`
 - 린트: `yarn run lint`
+- 자동 정리: `yarn run format`
 - 전체 취약점 확인: `yarn npm audit --all --recursive`
 
 GitHub Actions는 SHA로 고정한 `jdx/mise-action`과 mise `2026.12.14`를 사용하며, `mise.lock` 기반 잠금 설치를 수행합니다. action이나 mise 버전을 올릴 때는 공식 릴리스와 전체 커밋 SHA를 확인하고 lockfile을 다시 생성합니다.
@@ -111,14 +112,11 @@ Yarn은 `mise.toml`에서 `aqua:yarnpkg/berry` 백엔드로 명시합니다. mis
 ## 🔐 의존성 보안 유지보수
 
 - 전체 개발 의존성의 취약점은 `yarn npm audit --all --recursive`로 확인합니다.
-- 2026-08-25 기준 `eslint-config-taeyoon@0.2.2`와 일부 하위 플러그인은 ESLint 10을 peer 범위로 선언하지 않으므로, 이 저장소는 peer 요구사항을 충족하는 최신 ESLint 9.x를 사용합니다.
-- ESLint 9 지원 종료 알림은 보안 취약점과 구분하며 숨기지 않습니다. `eslint-config-taeyoon`과 관련 플러그인이 ESLint 10 지원 버전을 공개하면 ESLint와 함께 갱신하고 `yarn install --immutable`, `yarn run lint`, `yarn npm audit --all --recursive`를 다시 확인한 뒤 이 기록을 제거합니다.
-- TypeScript는 `@typescript-eslint`가 지원하는 최신 범위 때문에 6.x를 유지합니다. TypeScript 7 지원 버전이 공개되면 함께 갱신하고 린트를 다시 확인합니다.
 
 ## 🧱 개발 기준
 
 - 새 프레임워크, 빌드 시스템, 런타임 추상화를 도입하지 않습니다. 작은 자동화 저장소의 범위를 유지합니다.
-- 생성된 마크다운과 출력물은 기존 Prettier 흐름을 따릅니다.
+- Markdown 린트와 포맷 규칙은 `@taeyoon0137/configs`의 Remark 설정을 확장해서 사용합니다.
 - 생성 스크립트는 단순하고 명시적으로 유지합니다. 알려진 로컬 자산을 템플릿에 주입하는 범위를 벗어나지 않습니다.
 
 ## ✅ 변경 후 확인 기준
@@ -129,7 +127,7 @@ Yarn은 `mise.toml`에서 `aqua:yarnpkg/berry` 백엔드로 명시합니다. mis
 - `resources/README.preset.md` 변경: `yarn run readme` 후 `git diff --check`
 - 히어로 wrapper 또는 `resources/hero.*` 이미지 변경: `yarn run readme` 후 `git diff --check`
 - 로고 SVG 변경: `yarn run readme` 후 `git diff --check`
-- 스크립트나 TypeScript 설정 변경: 영향을 받는 생성 명령 실행 후 `git diff --check`
+- 스크립트 변경: 영향을 받는 생성 명령 실행 후 `git diff --check`
 - 작업 종료 전 `git status --short`로 변경 범위를 한 번 더 확인합니다.
 
 실행할 수 없는 항목은 성공한 것처럼 말하지 않고 이유와 함께 보고합니다.

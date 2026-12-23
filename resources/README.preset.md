@@ -22,16 +22,16 @@
 
 ## 👋 About Me
 
-- Product Designer [@Inédit Inc.] (Brandazine)
-- Product Designer [@Vendit Inc.]
-- Lead Product Designer & FE Engineer(RN) [@Whatssub Co., Ltd.]
-- [Resume – Taeyoon Dot.]
+- Product Designer [@Inédit Inc.][] (Brandazine)
+- Product Designer [@Vendit Inc.][]
+- Lead Product Designer & FE Engineer(RN) [@Whatssub Co., Ltd.][]
+- [Resume – Taeyoon Dot.][]
 
 ## 📦 Personal Projects
 
-- [Arch] – 평소 쓰는 AI 에이전트를 연결해 탭에서 바로 작업을 맡길 수 있는 macOS용 브라우저
-- [Project Stellar] – (개발 중) 디자인 파일을 폴더와 Git 저장소에서 관리하는 macOS용 UI 디자인 도구
-- [Flow] – 제품 기획 단계에서 애플리케이션의 사용자 경험을 재사용과 확장이 쉬운 단위로 추상화하는 설계 방법론
+- [Arch][] – 평소 쓰는 AI 에이전트를 연결해 탭에서 바로 작업을 맡길 수 있는 macOS용 브라우저
+- [Project Stellar][] – (개발 중) 디자인 파일을 폴더와 Git 저장소에서 관리하는 macOS용 UI 디자인 도구
+- [Flow][] – 제품 기획 단계에서 애플리케이션의 사용자 경험을 재사용과 확장이 쉬운 단위로 추상화하는 설계 방법론
 
 ## 🔥 Tech Stack
 
@@ -70,7 +70,7 @@
 
 ## 📌 Tips
 
-- 이 [README.md] 상단의 배너는 라이트모드와 다크모드에 따라 색상이 변한답니다!
+- 이 [README.md][] 상단의 배너는 라이트모드와 다크모드에 따라 색상이 변한답니다!
 
 [@Inédit Inc.]: https://brandazine.com/
 [@Vendit Inc.]: https://www.vendit.co.kr/

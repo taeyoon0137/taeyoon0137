@@ -113,7 +113,7 @@ jobs:
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- package.json yarn.lock .pnp.cjs .pnp.loader.mjs CHANGELOG.md .changeset README.md resources/readme-hero.svg
+          git add -- package.json yarn.lock CHANGELOG.md .changeset README.md resources/readme-hero.svg
           git commit -m "Chore: Release v${VERSION}"
           yarn changeset git-tag
 
