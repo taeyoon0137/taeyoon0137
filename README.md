@@ -73,10 +73,17 @@
 - 이 [README.md][] 상단의 배너는 라이트모드와 다크모드에 따라 색상이 변한답니다!
 
 [@Inédit Inc.]: https://brandazine.com/
+
 [@Vendit Inc.]: https://www.vendit.co.kr/
+
 [@Whatssub Co., Ltd.]: https://whatssub.co
+
 [Resume – Taeyoon Dot.]: https://resume.taeyoon.xyz/
+
 [Arch]: https://github.com/taeyoon0137/arch-browser
+
 [Project Stellar]: https://github.com/taeyoon0137/project-stellar
+
 [Flow]: https://github.com/taeyoon0137/flow
+
 [README.md]: #

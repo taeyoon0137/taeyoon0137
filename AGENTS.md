@@ -154,6 +154,7 @@ Windows에서는 일반 사용자 권한으로 `ln -s`가 동작하지 않거나
    ```
 
 2. Git for Windows를 사용한다면 `git config core.symlinks` 값을 확인하고 `false`라면 `git config core.symlinks true` 후 다시 체크아웃합니다.
+
 3. symlink을 사용할 수 없는 환경이라면 `CLAUDE.md`를 `AGENTS.md`의 일반 파일 사본으로 둡니다. 이 경우 `AGENTS.md`를 수정할 때 같은 변경을 `CLAUDE.md`에도 반영하고, 커밋 전에 `diff AGENTS.md CLAUDE.md` 결과가 비어 있는지 확인합니다.
 
 ## 🧾 커밋 원칙
