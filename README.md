@@ -32,9 +32,6 @@
 - [Arch] – 평소 쓰는 AI 에이전트를 연결해 탭에서 바로 작업을 맡길 수 있는 macOS용 브라우저
 - [Project Stellar] – (개발 중) 디자인 파일을 폴더와 Git 저장소에서 관리하는 macOS용 UI 디자인 도구
 - [Flow] – 제품 기획 단계에서 애플리케이션의 사용자 경험을 재사용과 확장이 쉬운 단위로 추상화하는 설계 방법론
-- [Echoscript] – 각 스크립트의 실행 시작과 종료를 기록하는 Yarn 플러그인
-- [eslint-config-taeyoon] – 개인 프로젝트에서 쓰는 ESLint 설정을 담은 npm 패키지
-- [readme-md], [agents-md], [utility-scripts] – README.md와 AGENTS.md 작성 지침 및 기본 서식, macOS용 스크립트 모음
 
 ## 🔥 Tech Stack
 
@@ -82,9 +79,4 @@
 [Arch]: https://github.com/taeyoon0137/arch-browser
 [Project Stellar]: https://github.com/taeyoon0137/project-stellar
 [Flow]: https://github.com/taeyoon0137/flow
-[Echoscript]: https://github.com/taeyoon0137/echoscript
-[eslint-config-taeyoon]: https://github.com/taeyoon0137/eslint-config-taeyoon
-[readme-md]: https://github.com/taeyoon0137/readme-md
-[agents-md]: https://github.com/taeyoon0137/agents-md
-[utility-scripts]: https://github.com/taeyoon0137/utility-scripts
 [README.md]: #
