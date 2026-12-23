@@ -112,6 +112,7 @@ Yarn은 `mise.toml`에서 `aqua:yarnpkg/berry` 백엔드로 명시합니다. mis
 ## 🔐 의존성 보안 유지보수
 
 - 전체 개발 의존성의 취약점은 `yarn npm audit --all --recursive`로 확인합니다.
+- `remark-cli`와 `remark-validate-links`가 사용하는 `unified-engine` 11에는 취약한 `glob`과 `minimatch`가 포함됩니다. 두 패키지가 12를 사용할 때까지 `resolutions`에서 `unified-args`와 `unified-engine`을 12로 지정합니다.
 
 ## 🧱 개발 기준
 
